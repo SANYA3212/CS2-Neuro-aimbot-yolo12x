@@ -1,0 +1,21 @@
+{
+  "conf_thr": 0.71,
+  "iou_thr": 0.71,
+  "imgsz": 832,
+  "fov_radius_a": 218,
+  "fov_radius_b": 60,
+  "detect_mode": "A",
+  "show_fov_a": true,
+  "show_fov_b": true,
+  "fps_limit": 240,
+  "capture_mult": 1,
+  "aim_enabled": true,
+  "aim_sens": 1.2,
+  "aim_speed": 9,
+  "head_ratio": 0.05,
+  "invert_y": false,
+  "deadzone": 0,
+  "input_method": "wininput_rel",
+  "kb_use_sc": true,
+  "kb_hold": true
+}
